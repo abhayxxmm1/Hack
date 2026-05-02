@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/abhayghongade/Documents/GitHub/Hack/output/basics'
+relocations:     []
+...
